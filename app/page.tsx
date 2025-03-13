@@ -45,7 +45,7 @@ export default function Home() {
         />
       )}
       <div className="text-center mb-8">
-        <h1 className="text-4xl">Will you be mine forever</h1>
+        <h1 className="text-4xl ">Will you be mine forever</h1>
       </div>
     </div>
   );
