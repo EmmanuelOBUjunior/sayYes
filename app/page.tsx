@@ -44,6 +44,9 @@ export default function Home() {
           numberOfPieces={500}
         />
       )}
+      <div className="text-center mb-8">
+
+      </div>
     </div>
   );
 }
