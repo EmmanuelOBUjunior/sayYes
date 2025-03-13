@@ -54,9 +54,10 @@ export default function Home() {
       </div>
       <div className="relative w-full max-w-md h-64 mb-8">
         <Image
-          src=""
+          src="/couple.jpg"
           alt="Image of the person who will be mine forever"
-          fill
+          width={350}
+          height={100}
           style={{ objectFit: "cover" }}
           className="rounded-lg shadow-lg"
         />
