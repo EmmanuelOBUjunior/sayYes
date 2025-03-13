@@ -86,7 +86,8 @@ export default function Home() {
         </div>
       ):(
         <div className="flex space-x-8 mt-8">
-          
+          <button onClick={handleYesClick} className="bg-gree-500 hover:bg-green-600 text-white">Yes</button>
+          <button>No</button>
         </div>
       )}
     </div>
