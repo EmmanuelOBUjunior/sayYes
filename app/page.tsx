@@ -80,7 +80,7 @@ export default function Home() {
         </div>
       )}
       {showHearts? (
-        <div className=""></div>
+        <div className="text-center mt-8"></div>
       ):(
         <div></div>
       )}
