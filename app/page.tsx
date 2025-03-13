@@ -85,7 +85,9 @@ export default function Home() {
           <p className="text-xl text-gray-700">I love you so much! ❤️</p>
         </div>
       ):(
-        <div></div>
+        <div className="flex space-x-8 mt-8">
+          
+        </div>
       )}
     </div>
   );
