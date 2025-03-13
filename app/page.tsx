@@ -81,6 +81,8 @@ export default function Home() {
       )}
       {showHearts? (
         <div className=""></div>
+      ):(
+        <div></div>
       )}
     </div>
   );
