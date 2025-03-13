@@ -79,15 +79,25 @@ export default function Home() {
           ))}
         </div>
       )}
-      {showHearts? (
+      {showHearts ? (
         <div className="text-center mt-8 animate-fade-in">
-          <h2 className="text-3xl font-bold text-pink-600 mb-4">I knew you'd say YES</h2>
+          <h2 className="text-3xl font-bold text-pink-600 mb-4">
+            I knew you'd say YES
+          </h2>
           <p className="text-xl text-gray-700">I love you so much! ❤️</p>
         </div>
-      ):(
+      ) : (
         <div className="flex space-x-8 mt-8">
-          <button onClick={handleYesClick} className="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105" style={{transform: `scale(${yesButtonSize})`}}>Yes</button>
-          <button onClick={handleNoClick} className="">No</button>
+          <button
+            onClick={handleYesClick}
+            className="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105"
+            style={{ transform: `scale(${yesButtonSize})` }}
+          >
+            Yes
+          </button>
+          <button onClick={handleNoClick} className="">
+            No
+          </button>
         </div>
       )}
     </div>
