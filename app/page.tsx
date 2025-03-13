@@ -56,8 +56,7 @@ export default function Home() {
         <Image
           src="/couple.jpg"
           alt="Image of the person who will be mine forever"
-          width={350}
-          height={100}
+          fill
           style={{ objectFit: "cover" }}
           className="rounded-lg shadow-lg"
         />
