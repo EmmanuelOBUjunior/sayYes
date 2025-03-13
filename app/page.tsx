@@ -49,8 +49,21 @@ export default function Home() {
         <p className = 'text-xl text-gray-700'>I promise to love you everyday of my life</p>
       </div>
       <div className="relative w-full max-w-md h-64 mb-8">
-
+          <Image
+          src=''
+          alt="Image of the person who will be mine forever"
+          fill
+          style={{objectFit:'cover'}}
+          className="rounded-lg shadow-lg"
+          />
       </div>
+      
+      {showHearts && (
+        <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
+
+        </div>
+      )}
+
     </div>
   );
 }
