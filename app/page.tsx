@@ -45,29 +45,38 @@ export default function Home() {
         />
       )}
       <div className="text-center mb-8">
-        <h1 className="text-4xl font-bold text-pink-600 mb-4">Will you be mine forever</h1>
-        <p className = 'text-xl text-gray-700'>I promise to love you everyday of my life</p>
+        <h1 className="text-4xl font-bold text-pink-600 mb-4">
+          Will you be mine forever
+        </h1>
+        <p className="text-xl text-gray-700">
+          I promise to love you everyday of my life
+        </p>
       </div>
       <div className="relative w-full max-w-md h-64 mb-8">
-          <Image
-          src=''
+        <Image
+          src=""
           alt="Image of the person who will be mine forever"
           fill
-          style={{objectFit:'cover'}}
+          style={{ objectFit: "cover" }}
           className="rounded-lg shadow-lg"
-          />
+        />
       </div>
-      
+
       {showHearts && (
         <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
-          {[...Array(20)].map((_,i)=>(
-            <div key={i} className="absolute animate-fall" style={{left: `${Math.random()* 100}%`, animationDuration: `${Math.random() * 3 + 2}s`, animationDelay: `${Math.random() * 0.5}s`}}>
-
-            </div>
+          {[...Array(20)].map((_, i) => (
+            <div
+              key={i}
+              className="absolute animate-fall"
+              style={{
+                left: `${Math.random() * 100}%`,
+                animationDuration: `${Math.random() * 3 + 2}s`,
+                animationDelay: `${Math.random() * 0.5}s`,
+              }}
+            ></div>
           ))}
         </div>
       )}
-
     </div>
   );
 }
