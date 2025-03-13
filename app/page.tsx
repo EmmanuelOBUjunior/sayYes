@@ -90,12 +90,12 @@ export default function Home() {
         <div className="flex space-x-8 mt-8">
           <button
             onClick={handleYesClick}
-            className="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105"
+            className="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-6 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105"
             style={{ transform: `scale(${yesButtonSize})` }}
           >
             Yes
           </button>
-          <button onClick={handleNoClick} className="">
+          <button onClick={handleNoClick} className="bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-6 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105" style={{transform: `scale(${noButtonSize})`}}>
             No
           </button>
         </div>
