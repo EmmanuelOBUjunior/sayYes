@@ -1,3 +1,4 @@
+'use client'
 import Image from "next/image";
 import { useEffect, useState } from "react";
 
@@ -33,7 +34,7 @@ export default function Home() {
   }
 
   return (
-    <div>
+    <div className = 'flex min-h-screen flex-col items-center justify-center p-4 bg-gradient-to-r'>
 
     </div>
   );
