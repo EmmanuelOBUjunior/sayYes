@@ -1,50 +1,49 @@
-'use client'
+"use client";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import ReactConfetti from "react-confetti";
 
 export default function Home() {
-  const [yesButtonSize, setYesButtonSize] = useState(1)
-  const [noButtonSize, setNoButtonSize] = useState(1)
-  const [showHearts, setShowHearts] = useState(false)
-  const [showConfetti, setShowConfetti] = useState(false)
+  const [yesButtonSize, setYesButtonSize] = useState(1);
+  const [noButtonSize, setNoButtonSize] = useState(1);
+  const [showHearts, setShowHearts] = useState(false);
+  const [showConfetti, setShowConfetti] = useState(false);
   const [windowSize, setWindowSize] = useState({
-    width: typeof window !== 'undefined' ? window.innerWidth : 0,
-    height: typeof window !== 'undefined' ? window.innerHeight : 0
-  })
+    width: typeof window !== "undefined" ? window.innerWidth : 0,
+    height: typeof window !== "undefined" ? window.innerHeight : 0,
+  });
 
-  useEffect(()=>{
-    const handleResize = () =>{
+  useEffect(() => {
+    const handleResize = () => {
       setWindowSize({
         width: window.innerWidth,
-        height: window.innerHeight
-      })
-    }
-    window.addEventListener('resize', handleResize)
-    return ()=> window.removeEventListener('resize', handleResize)
-  },[])
+        height: window.innerHeight,
+      });
+    };
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
 
-  const handleNoClick = () =>{
-    setNoButtonSize(Math.max(0.1, noButtonSize - 0.1))
+  const handleNoClick = () => {
+    setNoButtonSize(Math.max(0.1, noButtonSize - 0.1));
     setYesButtonSize(yesButtonSize + 0.2);
-  }
+  };
 
-  const handleYesClick = () =>{
-    setShowConfetti(true)
-    setShowHearts(true)
-  }
+  const handleYesClick = () => {
+    setShowConfetti(true);
+    setShowHearts(true);
+  };
 
   return (
-    <div className = 'flex min-h-screen flex-col items-center justify-center p-4 bg-gradient-to-r from-pink-100 to-purple-100'>
-      {
-        showConfetti &&(
-          <ReactConfetti
+    <div className="flex min-h-screen flex-col items-center justify-center p-4 bg-gradient-to-r from-pink-100 to-purple-100">
+      {showConfetti && (
+        <ReactConfetti
           width={windowSize.width}
           height={windowSize.height}
           recycle={false}
-          />
-        )
-      }
+          numberOfPieces={500}
+        />
+      )}
     </div>
   );
 }
