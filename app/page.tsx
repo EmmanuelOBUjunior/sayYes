@@ -73,7 +73,9 @@ export default function Home() {
                 animationDuration: `${Math.random() * 3 + 2}s`,
                 animationDelay: `${Math.random() * 0.5}s`,
               }}
-            ></div>
+            >
+              <span className="text-4xl">❤️</span>
+            </div>
           ))}
         </div>
       )}
