@@ -1,6 +1,7 @@
 'use client'
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import ReactConfetti from "react-confetti";
 
 export default function Home() {
   const [yesButtonSize, setYesButtonSize] = useState(1)
@@ -34,8 +35,16 @@ export default function Home() {
   }
 
   return (
-    <div className = 'flex min-h-screen flex-col items-center justify-center p-4 bg-gradient-to-r'>
-
+    <div className = 'flex min-h-screen flex-col items-center justify-center p-4 bg-gradient-to-r from-pink-100 to-purple-100'>
+      {
+        showConfetti &&(
+          <ReactConfetti
+          width={windowSize.width}
+          height={windowSize.height}
+          recycle={false}
+          />
+        )
+      }
     </div>
   );
 }
