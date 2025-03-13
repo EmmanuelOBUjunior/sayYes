@@ -45,7 +45,7 @@ export default function Home() {
         />
       )}
       <div className="text-center mb-8">
-        <h1 className="text-4xl font-bold text-pink-600 mb-4">
+        <h1 className="leckerli text-5xl font-bold text-pink-600 mb-4">
           Will you be mine forever
         </h1>
         <p className="text-xl text-gray-700">

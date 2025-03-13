@@ -3,7 +3,7 @@
 @theme {
   --animate-fall: fall 3s linear forwards;
   --animate-fade-in: fade-in 1s ease-in-out 
-
+  --font-leckerli: "Leckerli One", cursive;
 
   @keyframes fall {
     0% {
@@ -25,5 +25,11 @@
     100% {
       opacity: 1;
     }
+  }
+}
+
+@layer components{
+  h1{
+    font-family: "Leckerli One", cursive;;
   }
 }
