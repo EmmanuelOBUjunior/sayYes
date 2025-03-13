@@ -1,9 +1,40 @@
 import Image from "next/image";
+import { useEffect, useState } from "react";
 
 export default function Home() {
+  const [yesButtonSize, setYesButtonSize] = useState(1)
+  const [noButtonSize, setNoButtonSize] = useState(1)
+  const [showHearts, setShowHearts] = useState(false)
+  const [showConfetti, setShowConfetti] = useState(false)
+  const [windowSize, setWindowSize] = useState({
+    width: typeof window !== 'undefined' ? window.innerWidth : 0,
+    height: typeof window !== 'undefined' ? window.innerHeight : 0
+  })
+
+  useEffect(()=>{
+    const handleResize = () =>{
+      setWindowSize({
+        width: window.innerWidth,
+        height: window.innerHeight
+      })
+    }
+    window.addEventListener('resize', handleResize)
+    return ()=> window.removeEventListener('resize', handleResize)
+  },[])
+
+  const handleNoClick = () =>{
+    setNoButtonSize(Math.max(0.1, noButtonSize - 0.1))
+    setYesButtonSize(yesButtonSize + 0.2);
+  }
+
+  const handleYesClick = () =>{
+    setShowConfetti(true)
+    setShowHearts(true)
+  }
+
   return (
     <div>
-      
+
     </div>
   );
 }
