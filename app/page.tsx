@@ -95,7 +95,11 @@ export default function Home() {
           >
             Yes
           </button>
-          <button onClick={handleNoClick} className="bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-6 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105" style={{transform: `scale(${noButtonSize})`}}>
+          <button
+            onClick={handleNoClick}
+            className="bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-6 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105"
+            style={{ transform: `scale(${noButtonSize})` }}
+          >
             No
           </button>
         </div>
