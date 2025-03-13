@@ -2,7 +2,10 @@
 
 @theme {
   --animate-fall: fall 3s linear forwards;
-  --animate-fade-in: fade-in 1s ease-in-out @keyframes fall {
+  --animate-fade-in: fade-in 1s ease-in-out 
+
+
+  @keyframes fall {
     0% {
       transform: translateY(-10vh);
       opacity: 1;

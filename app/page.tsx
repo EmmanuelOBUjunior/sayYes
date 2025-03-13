@@ -80,7 +80,10 @@ export default function Home() {
         </div>
       )}
       {showHearts? (
-        <div className="text-center mt-8"></div>
+        <div className="text-center mt-8 animate-fade-in">
+          <h2 className="text-3xl font-bold text-pink-600 mb-4">I knew you'd say YES</h2>
+          <p className="text-xl text-gray-700">I love you so much! ❤️</p>
+        </div>
       ):(
         <div></div>
       )}
