@@ -45,7 +45,8 @@ export default function Home() {
         />
       )}
       <div className="text-center mb-8">
-        <h1 className="text-4xl ">Will you be mine forever</h1>
+        <h1 className="text-4xl font-bold text-pink-600 mb-4">Will you be mine forever</h1>
+        <p>I promise to love you everyday of my life</p>
       </div>
     </div>
   );
