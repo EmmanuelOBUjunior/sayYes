@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import image from "../couple.png";
+import image from "@/public/couple.png";
 import { useEffect, useState } from "react";
 import ReactConfetti from "react-confetti";
 
