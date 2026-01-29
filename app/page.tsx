@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import image from "../couple.png";
 import { useEffect, useState } from "react";
 import ReactConfetti from "react-confetti";
 
@@ -46,7 +47,7 @@ export default function Home() {
       )}
       <div className="text-center mb-8">
         <h1 className="leckerli text-5xl font-bold text-pink-600 mb-4">
-          Will you be mine forever
+          Will you be my valentine?
         </h1>
         <p className="text-xl text-gray-700">
           I promise to love you everyday of my life
@@ -54,7 +55,7 @@ export default function Home() {
       </div>
       <div className="relative w-full max-w-md h-64 mb-8">
         <Image
-          src="/couple.jpg"
+          src={image}
           alt="Image of the person who will be mine forever"
           fill
           style={{ objectFit: "cover" }}
