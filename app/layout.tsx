@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Say Yes",
-  description: "Will you marry me. Say yes",
+  description: "Be my val. Say yes",
 };
 
 export default function RootLayout({
